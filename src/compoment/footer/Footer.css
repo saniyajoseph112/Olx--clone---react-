@@ -1,0 +1,93 @@
+.footer {
+    background-color: white; /* Dark green background */
+    color: #ffffff; /* White text */
+    font-family: Arial, sans-serif; 
+    padding-top: 400px;
+
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 10%; /* Top, bottom padding + horizontal spacing */
+    background-color: #f2f4f5; /* Light gray background */
+    color: #002F34; 
+    gap: 6px;
+    padding-left: 20px;
+}
+
+.footer-column {
+    flex: 1; /* Equal column width */
+    margin-left: 40px;
+    margin-right: -5px;
+}
+
+.footer-heading {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 10px; 
+   
+    /* Spacing below headings */
+}
+
+.footer-list {
+    list-style: none;
+    padding: 0;
+    
+}
+.app-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 100px;
+}
+.footer-column img{
+    width: 120px;
+    
+}
+.footer-bottom {
+    background-color: #002F34; /* Dark green background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 10%; /* Bottom padding */
+    flex-direction: column;
+    text-align: center;
+}
+
+.footer-brands {
+    display: flex;
+    justify-content: center;
+    gap: 30px; /* Space between brand logos */
+    margin-bottom: 20px;
+}
+
+.footer-brands img {
+    height: 60px; /* Consistent height for logos */
+    cursor: pointer;
+    justify-content: space-between;
+    padding-left: 50px;
+}
+.footer-info {
+    font-size: 12px;
+    color: #ffffff; /* White text */
+}
+
+.car-trade-tech{
+    height: 160px;
+    width: 100px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 9px;
+    margin-top: 7px;
+}
+
+.social-icons i {
+    font-size: 15px;
+    color: #002F34; /* Dark text for social icons */
+}
+
+.social-icons i:hover {
+    color: #000; /* Hover effect for icons */
+}
